@@ -227,14 +227,34 @@ export function HeroSection() {
                     dragElastic={0.22}
                     onDragEnd={handleDragEnd}
                     whileDrag={{ scale: 0.98, cursor: 'grabbing' }}
-                    className="w-full h-full cursor-grab active:cursor-grabbing select-none"
+                    className="relative w-full h-full cursor-grab active:cursor-grabbing select-none overflow-hidden"
                   >
-                    <img
-                      src={activeCard.image}
-                      alt={activeCard.alt}
-                      draggable={false}
-                      className="w-full h-full object-cover pointer-events-none select-none"
-                    />
+                    {activeCard.isTall ? (
+                      <>
+                        {/* Same image zoomed & blurred smoothly to fill the side edges seamlessly */}
+                        <img
+                          src={activeCard.image}
+                          alt=""
+                          aria-hidden="true"
+                          draggable={false}
+                          className="absolute inset-0 w-full h-full object-cover scale-125 blur-xl brightness-[0.82] saturate-[1.08] pointer-events-none select-none"
+                        />
+                        {/* Full uncropped 4:5 portrait slide centered sharply on top */}
+                        <img
+                          src={activeCard.image}
+                          alt={activeCard.alt}
+                          draggable={false}
+                          className="relative z-10 w-full h-full object-contain pointer-events-none select-none shadow-[0_0_32px_rgba(20,12,8,0.45)]"
+                        />
+                      </>
+                    ) : (
+                      <img
+                        src={activeCard.image}
+                        alt={activeCard.alt}
+                        draggable={false}
+                        className="w-full h-full object-cover pointer-events-none select-none"
+                      />
+                    )}
                   </motion.div>
                 </AnimatePresence>
 

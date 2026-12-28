@@ -59,6 +59,7 @@ export interface BrandStoryCard {
   eyebrow: string;
   title: string;
   caption: string;
+  isTall?: boolean;
 }
 
 // The user's 5 real attached THE VIVAH brand carousel creatives
@@ -70,6 +71,7 @@ export const BRAND_STORY_CARDS: BrandStoryCard[] = [
     eyebrow: '01 · Why Us',
     title: 'Shaadi Content Creators',
     caption: 'Yes, even if you already have videographers!',
+    isTall: true,
   },
   {
     id: 'story-2',
@@ -81,19 +83,19 @@ export const BRAND_STORY_CARDS: BrandStoryCard[] = [
   },
   {
     id: 'story-3',
-    image: '/assets/aistudio/IMG-20261228-WA0030_18202791.jpg',
-    alt: 'THE VIVAH slide: Because your love deserves more — preserving feelings behind every celebration',
-    eyebrow: '03 · The Feeling',
-    title: 'Your Love Deserves More',
-    caption: 'Stolen glances, inside jokes & real reactions.',
+    image: '/assets/aistudio/IMG-20261228-WA0029_d47c0ce1.jpg',
+    alt: 'THE VIVAH slide: Making memories go live fast — instant edits and wedding cheerleaders',
+    eyebrow: '03 · Live & Fast',
+    title: 'Instant Edits, On-Site',
+    caption: 'Edited reels within hours — sometimes minutes!',
   },
   {
     id: 'story-4',
-    image: '/assets/aistudio/IMG-20261228-WA0029_d47c0ce1.jpg',
-    alt: 'THE VIVAH slide: Making memories go live fast — instant edits and wedding cheerleaders',
-    eyebrow: '04 · Live & Fast',
-    title: 'Instant Edits, On-Site',
-    caption: 'Edited reels within hours — sometimes minutes!',
+    image: '/assets/aistudio/IMG-20261228-WA0030_18202791.jpg',
+    alt: 'THE VIVAH slide: Because your love deserves more — preserving feelings behind every celebration',
+    eyebrow: '04 · The Feeling',
+    title: 'Your Love Deserves More',
+    caption: 'Stolen glances, inside jokes & real reactions.',
   },
   {
     id: 'story-5',
